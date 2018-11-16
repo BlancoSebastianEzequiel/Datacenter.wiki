@@ -7,6 +7,6 @@ Configurar un entorno virtual para el proyecto: pyenv virtualenv 2.7.12 datacent
 Crear un archivo .python-version en el root del directorio del proyecto con contenidos "datacenter" para que el entorno se active automáticamente.
 
 Instalar dependencias: 
-* ```pip install -r requirements.txt```
+* ```pip install -r requirements.txt```  
 o también se puede correr el siguiente script que encapsula dicha sentencia
 * ```sh install.sh```
