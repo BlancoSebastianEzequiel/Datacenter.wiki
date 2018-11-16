@@ -10,3 +10,5 @@ Instalar dependencias:
 * ```pip install -r requirements.txt```  
 o también se puede correr el siguiente script que encapsula dicha sentencia
 * ```sh install.sh```
+## Pycharm - Configurar instalación de dependencias
+Entrar a ```settings -> Project: Datacenter -> Project interpreter``` .Luego tocar ```rueda de herramientas -> add -> new enviroment -> Location -> /home/sebastian/git/Datacenter/```
