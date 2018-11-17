@@ -25,8 +25,8 @@ Escribir lo siguiente:
 Donde la en password escribimos: ```frenetic```
 ## Levantar topologia
 * Abrir una terminal en el directorio de nuestro repositorio
-* ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
-* ejecutar ```pox/pox.py samples.spanning_tree```
+* Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
+* Ejecutar ```pox/pox.py samples.spanning_tree```
 * Abrir otra terminal en el directorio de nuestro repositorio
-* ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
-* ejecutar ``` sh Datacenter/lift_topology.sh```
+* Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
+* Ejecutar ``` sh Datacenter/lift_topology.sh```
