@@ -25,7 +25,7 @@ Escribir lo siguiente:
 * O tambien para no escribir una y otra vez este comando, como el GUEST-IP va a ser siempre el mismo (192.168.56.3) podemos ejecutar ```sh conect_to_VM.sh```. En caso de que la ip no sea la que esta harcodeada en el script se debe modificar
 ## Copiar nuestro repositorio a la VM
 * Abrir una terminal en el directorio de nuestro repositorio
-* Ejecutar una unica vez ```sh copy_to_VM.sh```
+* Ejecutar una unica vez ```sh copy_to_VM.sh``` con password: ```frenetic```
 * Luego, en caso de haber cambios en algun archivo de nuestro repo, para actualizar la carpeta de la VM se debe ejecutar: ```sh resync.sh``` con password: ```frenetic```
 ## Levantar topologia y controlador
 * Abrir una terminal en el directorio de nuestro repositorio
