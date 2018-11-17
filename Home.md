@@ -23,3 +23,10 @@ Escribir lo siguiente:
 * Desde la terminal propia de nuestro host (Windows/Linux/Mac), nos conectamos usando ssh y escribimos
 * ``` sudo ssh -Y frenetic@<GUEST-IP> ```
 Donde la en password escribimos: ```frenetic```
+## Levantar topologia
+* Abrir una terminal en el directorio de nuestro repositorio
+* ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
+* ejecutar ```pox/pox.py samples.spanning_tree```
+* Abrir otra terminal en el directorio de nuestro repositorio
+* ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
+* ejecutar ``` sh Datacenter/lift_topology.sh```
