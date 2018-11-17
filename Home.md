@@ -23,6 +23,10 @@ Escribir lo siguiente:
 * Desde la terminal propia de nuestro host (Windows/Linux/Mac), nos conectamos usando ssh y escribimos
 * ``` sudo ssh -Y frenetic@<GUEST-IP> ```
 Donde la en password escribimos: ```frenetic```
+## Copiar nuestro repositorio a la VM
+* Abrir una terminal en el directorio de nuestro repositorio
+* Ejecutar una unica vez ```sh copy_to_VM.sh```
+* Luego, en caso de haber cambios en algun archivo de nuestro repo, para actualizar la carpeta de la VM se debe ejecutar: ```sh resync.sh```
 ## Levantar topologia
 * Abrir una terminal en el directorio de nuestro repositorio
 * Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
