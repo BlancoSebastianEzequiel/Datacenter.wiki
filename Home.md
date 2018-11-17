@@ -21,8 +21,8 @@ Escribir lo siguiente:
 * ```ifconfig eth1```
 * Leer la direccion ip que esta despues de addr:
 * Desde la terminal propia de nuestro host (Windows/Linux/Mac), nos conectamos usando ssh y escribimos
-* ``` sudo ssh -Y frenetic@<GUEST-IP> ```
-Donde la en password escribimos: ```frenetic```
+* ``` sudo ssh -Y frenetic@<GUEST-IP> ``` Donde en password escribimos: ```frenetic```
+* O tambien para no escribir una y otra vez este comando, como el GUEST-IP va a ser siempre el mismo (192.168.56.3) podemos ejecutar ```sh conect_to_VM.sh```. En caso de que la ip no sea la que esta harcodeada en el script se debe modificar
 ## Copiar nuestro repositorio a la VM
 * Abrir una terminal en el directorio de nuestro repositorio
 * Ejecutar una unica vez ```sh copy_to_VM.sh```
