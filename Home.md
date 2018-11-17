@@ -27,10 +27,10 @@ Escribir lo siguiente:
 * Abrir una terminal en el directorio de nuestro repositorio
 * Ejecutar una unica vez ```sh copy_to_VM.sh```
 * Luego, en caso de haber cambios en algun archivo de nuestro repo, para actualizar la carpeta de la VM se debe ejecutar: ```sh resync.sh```
-## Levantar topologia
+## Levantar topologia y controlador
 * Abrir una terminal en el directorio de nuestro repositorio
 * Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
-* Ejecutar ```pox/pox.py samples.spanning_tree```
+* Ejecutar ```pox/pox.py launch```
 * Abrir otra terminal en el directorio de nuestro repositorio
 * Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
 * Ejecutar ``` sh Datacenter/lift_topology.sh```
