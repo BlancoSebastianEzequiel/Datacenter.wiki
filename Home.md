@@ -12,3 +12,14 @@ o también se puede correr el siguiente script que encapsula dicha sentencia
 * ```sh install.sh```
 ## Pycharm - Configurar instalación de dependencias
 Entrar a ```settings -> Project: Datacenter -> Project interpreter``` .Luego tocar ```rueda de herramientas -> add -> new enviroment -> Location -> /home/sebastian/git/Datacenter/```
+
+## levantar VM
+* iniciar VM
+* abrir terminal
+Escribir lo siguiente:
+* ```sudo dhclient eth1```
+* ```ifconfig eth1```
+* Leer la direccion ip que esta despues de addr:
+* Desde la terminal propia de nuestro host (Windows/Linux/Mac), nos conectamos usando ssh y escribimos
+* ``` sudo ssh -Y frenetic@<GUEST-IP> ```
+Donde la en password escribimos: ```frenetic```
