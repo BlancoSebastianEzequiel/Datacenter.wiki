@@ -36,3 +36,4 @@ Escribir lo siguiente:
 * Abrir otra terminal en el directorio de nuestro repositorio
 * Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
 * Ejecutar ``` sh Datacenter/lift_topology.sh```
+Frente al minimo cambio en algun archivo, para reflejar el cambio en la NM ejecutar: ```sh resync.sh```
