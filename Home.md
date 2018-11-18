@@ -28,7 +28,7 @@ Escribir lo siguiente:
 ## Copiar nuestro repositorio a la VM
 * Abrir una terminal en el directorio de nuestro repositorio
 * Ejecutar una unica vez ```sh copy_to_VM.sh``` con password: ```frenetic```
-* Luego, en caso de haber cambios en algun archivo de nuestro repo, para actualizar la carpeta de la VM se debe ejecutar: ```sh resync.sh``` con password: ```frenetic```
+* Luego, en caso de haber cambios en algun archivo de nuestro repo, para actualizar la carpeta de la VM se debe ejecutar: ```sh resync.sh```. Le configure para no escribir el password: ```frenetic```.
 ## Levantar topologia y controlador
 * Abrir una terminal en el directorio de nuestro repositorio
 * Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
