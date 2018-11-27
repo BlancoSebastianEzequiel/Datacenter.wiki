@@ -1,6 +1,6 @@
 ## Entorno virtual
 
-Instalar Python 3.6.6: ```pyenv install 2.7```
+Instalar Python 2.7: ```pyenv install 2.7```
 
 Configurar un entorno virtual para el proyecto: pyenv virtualenv 2.7 datacenter
 
