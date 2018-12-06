@@ -18,7 +18,7 @@ Instalar en OS X es complicado, ya que no hay una versión oficial para ello. An
 
 [Homebrew](http://brew.sh/) no le permite instalar ```sshpass``` por defecto. Pero puedes usar el siguiente paquete de ```brew``` no oficial para eso: 
  
-```$ brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb```
+```brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb```
 
 ## levantar VM
 * iniciar VM
