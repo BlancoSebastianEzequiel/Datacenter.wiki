@@ -1,5 +1,8 @@
 ## Descargarse VM
-click [aqui](http://campus.fi.uba.ar/mod/url/view.php?id=101194)
+* click [aqui](http://campus.fi.uba.ar/mod/url/view.php?id=101194)
+* Descargarse ```oracle VM VirtualBox ``` (version 5)
+
+
 
 ## Instalar dependencias: 
 * ```pip install -r requirements.txt```  
