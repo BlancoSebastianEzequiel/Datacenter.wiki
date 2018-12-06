@@ -5,6 +5,9 @@ o también se puede correr el siguiente script que encapsula dicha sentencia
 ## Pycharm - Configurar instalación de dependencias
 Entrar a ```settings -> Project: Datacenter -> Project interpreter``` .Luego tocar ```rueda de herramientas -> add -> new enviroment -> Location -> /home/sebastian/git/Datacenter/```
 
+## Contrseña de la VM
+Para no escribir la contraseña ```frenetic``` contantemente cada vez que usamos la VM podemos instalar sshpass que nos ayudara a no escribirlo ```sudo apt-get install sshpass```
+
 ## levantar VM
 * iniciar VM
 * abrir terminal
