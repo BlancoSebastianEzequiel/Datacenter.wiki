@@ -18,5 +18,5 @@ Escribir lo siguiente:
 * Ejecutar ```pox/pox.py launch```
 * Abrir otra terminal en el directorio de nuestro repositorio
 * Ejecutar ``` sh conect_to_VM.sh``` con password: ```frenetic```
-* Ejecutar ``` sh Datacenter/scripts/lift_topology.sh```
+* Ejecutar ```sudo mn --custom src/topology.py --topo mytopo --mac --switch ovsk --controller remote```
 Frente al mínimo cambio en algún archivo, para reflejar el cambio en la VM ejecutar: ```sh scripts/resync.sh```
