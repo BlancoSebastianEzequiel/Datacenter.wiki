@@ -6,7 +6,19 @@ o también se puede correr el siguiente script que encapsula dicha sentencia
 Entrar a ```settings -> Project: Datacenter -> Project interpreter``` .Luego tocar ```rueda de herramientas -> add -> new enviroment -> Location -> /home/sebastian/git/Datacenter/```
 
 ## Contrseña de la VM
-Para no escribir la contraseña ```frenetic``` contantemente cada vez que usamos la VM podemos instalar sshpass que nos ayudara a no escribirlo ```sudo apt-get install sshpass```
+Para no escribir la contraseña ```frenetic``` contantemente cada vez que usamos la VM podemos instalar ```sshpass``` que nos ayudara a no escribirlo:
+### instalarlo en Ubuntu
+```apt-get install sshpass```
+    
+### instalarlo en OS X
+
+Instalar en OS X es complicado, ya que no hay una versión oficial para ello. Antes de empezar, usted necesita [install xcode and command line tools](http://guide.macports.org/chunked/installing.xcode.html).
+
+### Installing with Homebrew
+
+[Homebrew](http://brew.sh/) no le permite instalar ```sshpass``` por defecto. Pero puedes usar el siguiente paquete de ```brew``` no oficial para eso: 
+ 
+```$ brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb```
 
 ## levantar VM
 * iniciar VM
