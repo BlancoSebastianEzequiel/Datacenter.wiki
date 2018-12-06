@@ -1,3 +1,6 @@
+## Descargarse VM
+click [aqui](http://campus.fi.uba.ar/mod/url/view.php?id=101194)
+
 ## Instalar dependencias: 
 * ```pip install -r requirements.txt```  
 o también se puede correr el siguiente script que encapsula dicha sentencia
