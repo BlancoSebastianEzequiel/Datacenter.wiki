@@ -8,7 +8,8 @@ Crear un archivo ```.python-version``` en el root del directorio del proyecto y 
 
 ## Pycharm - Configurar instalación de dependencias
 Para que las dependencias instaladas en nuestro entorno virtual sean reflejadas en nuestra ide de pycharm debemos:  
-Entrar a ```settings -> Project: Datacenter -> Project interpreter``` .Luego tocar ```rueda de herramientas -> add -> new enviroment -> Location -> /home/sebastian/git/Datacenter/```
+Entrar a ```settings -> Project: Datacenter -> Project interpreter``` .  
+Luego tocar ```rueda de herramientas -> add -> new enviroment -> Location -> /home/sebastian/git/Datacenter/```
 
 ## Levantar proyecto en maquina virtual
 ver [maquina virtual](https://github.com/BlancoSebastianEzequiel/Datacenter/wiki/Maquina-Virtual)
