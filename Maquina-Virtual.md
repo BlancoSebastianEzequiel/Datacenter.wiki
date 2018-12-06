@@ -20,6 +20,8 @@ Instalar en OS X es complicado, ya que no hay una versión oficial para ello. An
  
 ```$ brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb```
 
+En el archivo  ```scripts/resync.sh``` se puede ver como utilizamos este modulo para no ingresar la contraseña de la VM.
+
 ## levantar VM
 * iniciar VM
 * abrir terminal
